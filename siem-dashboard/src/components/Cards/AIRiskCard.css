@@ -1,0 +1,131 @@
+.ai-card {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  min-height: 100%;
+}
+
+.ai-card::before {
+  content: "";
+  position: absolute;
+  top: -55px;
+  right: -30px;
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle, rgba(255, 122, 24, 0.14), transparent 70%);
+  pointer-events: none;
+}
+
+.ai-card::after {
+  content: "";
+  position: absolute;
+  bottom: -60px;
+  left: -35px;
+  width: 160px;
+  height: 160px;
+  background: radial-gradient(circle, rgba(255, 61, 119, 0.12), transparent 72%);
+  pointer-events: none;
+}
+
+.ai-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+  text-align: left;
+  position: relative;
+  z-index: 1;
+}
+
+.ai-card-header h3 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.ai-card-header h3 svg {
+  color: var(--brand-orange);
+}
+
+.ai-badge {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #fff;
+  background: linear-gradient(135deg, rgba(255, 61, 119, 0.22), rgba(255, 122, 24, 0.22));
+  border: 1px solid rgba(255, 122, 24, 0.2);
+}
+
+.ai-progress-wrap {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.ai-status {
+  margin: 18px 0 6px;
+  font-weight: 700;
+  font-size: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.ai-status.danger {
+  color: var(--brand-pink);
+}
+
+.ai-subtext {
+  display: inline-block;
+  color: var(--text-soft);
+  font-size: 13px;
+  position: relative;
+  z-index: 1;
+}
+
+/* subtle pulse glow */
+.ai-card {
+  animation: aiGlow 3.2s infinite ease-in-out;
+}
+
+@keyframes aiGlow {
+  0% {
+    box-shadow:
+      0 0 0 rgba(255, 61, 119, 0),
+      0 10px 30px rgba(0, 0, 0, 0.35);
+  }
+  50% {
+    box-shadow:
+      0 0 26px rgba(255, 122, 24, 0.12),
+      0 12px 34px rgba(0, 0, 0, 0.42);
+  }
+  100% {
+    box-shadow:
+      0 0 0 rgba(255, 61, 119, 0),
+      0 10px 30px rgba(0, 0, 0, 0.35);
+  }
+}
+
+@media (max-width: 700px) {
+  .ai-card-header {
+    margin-bottom: 18px;
+  }
+
+  .ai-card-header h3 {
+    font-size: 16px;
+  }
+
+  .ai-progress-wrap {
+    width: 130px;
+    height: 130px;
+  }
+}

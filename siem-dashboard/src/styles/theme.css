@@ -1,0 +1,35 @@
+:root {
+
+  /* ===== BACKGROUNDS ===== */
+  --bg-main: #050507;
+  --bg-soft: #0d0d14;
+  --panel: #14141d;
+  --panel-2: #1a1a26;
+
+  /* ===== BRAND COLORS (FROM LOGO) ===== */
+  --brand-orange: #ff7a18;
+  --brand-pink: #ff3d77;
+  --brand-coral: #ff5e62;
+  --brand-yellow: #ffc247;
+
+  /* MAIN BRAND GRADIENT */
+  --brand-gradient: linear-gradient(
+    135deg,
+    #ff3d77,
+    #ff7a18,
+    #ffc247
+  );
+
+  /* ===== TEXT ===== */
+  --text-main: #ffffff;
+  --text-muted: #a3a6b8;
+
+  /* ===== STATUS COLORS ===== */
+  --success: #00e676;
+  --danger: #ff4d4f;
+  --warning: #ffc247;
+
+  /* ===== BORDERS ===== */
+  --border: rgba(255,255,255,0.06);
+
+}

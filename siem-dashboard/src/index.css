@@ -1,0 +1,68 @@
+:root {
+  --bg-main: #050507;
+  --bg-soft: #0d0d14;
+  --panel: #14141d;
+  --panel-2: #1a1a26;
+
+  --brand-orange: #ff7a18;
+  --brand-coral: #ff5e62;
+  --brand-pink: #ff3d77;
+  --brand-yellow: #ffc247;
+  --brand-gradient: linear-gradient(135deg, #ff3d77, #ff7a18, #ffc247);
+
+  --text-main: #ffffff;
+  --text-muted: #a7adbd;
+  --text-soft: #7f8699;
+
+  --success: #00e676;
+  --danger: #ff4d4f;
+  --warning: #ffc247;
+
+  --border: rgba(255, 255, 255, 0.08);
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-main);
+  background: var(--bg-main);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  width: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(255, 61, 119, 0.08), transparent 25%),
+    radial-gradient(circle at top right, rgba(255, 122, 24, 0.08), transparent 28%),
+    linear-gradient(135deg, #050507 0%, #0b0b12 48%, #111118 100%);
+  color: var(--text-main);
+}
+
+body {
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}

@@ -1,0 +1,25 @@
+.alerts-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.alerts-table th {
+  text-align: left;
+  padding: 12px;
+  color: var(--text-muted);
+  font-weight: 500;
+  border-bottom: 1px solid var(--border);
+}
+
+.alerts-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.alerts-table tr:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+.critical { color: var(--danger); font-weight: 600; }
+.high { color: var(--brand-orange); font-weight: 600; }
+.medium { color: var(--warning); font-weight: 600; }

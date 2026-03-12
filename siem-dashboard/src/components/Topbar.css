@@ -1,0 +1,111 @@
+.topbar {
+  height: 72px;
+  background: rgba(15, 15, 22, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03));
+  padding: 12px 16px;
+  border-radius: 14px;
+  width: 360px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.25s ease;
+}
+
+.search:hover,
+.search:focus-within {
+  border-color: rgba(255, 122, 24, 0.28);
+  box-shadow: 0 0 0 4px rgba(255, 122, 24, 0.08);
+  transform: translateY(-1px);
+}
+
+.search svg {
+  color: var(--brand-orange);
+  font-size: 14px;
+}
+
+.search input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-main);
+  width: 100%;
+  font-size: 14px;
+}
+
+.search input::placeholder {
+  color: var(--text-soft);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-muted);
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 10px 14px;
+  border-radius: 14px;
+  transition: 0.25s ease;
+}
+
+.profile:hover {
+  border-color: rgba(255, 61, 119, 0.2);
+  color: var(--text-main);
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--success);
+  box-shadow: 0 0 10px var(--success), 0 0 18px rgba(0, 230, 118, 0.6);
+}
+
+.profile-role {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.profile-role strong {
+  font-size: 14px;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.profile-role span {
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 700px) {
+  .topbar {
+    padding: 0 14px;
+    gap: 12px;
+  }
+
+  .search {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 14px;
+  }
+
+  .profile {
+    display: none;
+  }
+}
